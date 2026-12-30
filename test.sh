@@ -25,4 +25,3 @@ cat << EOF
 Total: $((2 + 3))
 EOF
 
-cat << EOF > /tmp/a.txt

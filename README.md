@@ -27,7 +27,6 @@ Fedora Workstation, bash 5. They should work on most Linux distros, but I haven'
 ## What I'm working on
 
 - [x] Variables and basic scripting
-- [ ] [Next topic, e.g. loops, functions, argument handling]
 - [ ] Moving the useful scripts into their own repos
 
 ## Credit
